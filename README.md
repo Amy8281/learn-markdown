@@ -6,7 +6,7 @@
 
 This is a **bold** *italic* text sample. This is a __bold__ text sample.
 
-This is a [hyperlink](https://github.com/).
+This is a [hyperlink](https://github.com/). [hyperlink](More.md)
 
 ---
 
